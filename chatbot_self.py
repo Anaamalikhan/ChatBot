@@ -44,6 +44,7 @@ class ChatBot:
 # Create object and start chatbot
 
 
-bot = ChatBot("Full Stack Academy Chat Bot")
+bot = ChatBot(" Chat Bot for Institute")
 bot.run()
+
             
