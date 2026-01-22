@@ -1,4 +1,4 @@
-# 🤖 Chat Bot for Institute
+# 🤖 Chat Bot for my Institute
 
 A simple **Python-based command-line chatbot** designed to answer common queries related to an institute such as courses offered, fees, class timings, and location.  
 This project is ideal for beginners to understand **Object-Oriented Programming (OOP)** and basic chatbot logic.
